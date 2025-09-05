@@ -1,22 +1,22 @@
-# 👋 Hola, soy Lautaro García Rocha  
+# 👋 Hola, soy **Lautaro García Rocha**  
 
-🎓 Egresado de **Bachillerato Tecnológico en Informática (UTU ESI Buceo, 2024)**  
-💻 Apasionado por la programación, las bases de datos y la tecnología en general  
-🚀 Buscando mi primera experiencia laboral en IT  
+🎓 Recién egresado de **Bachillerato Tecnológico en Informática (UTU ESI Buceo, 2024)**  
+💻 Apasionado por la programación, las bases de datos y todo lo relacionado con la tecnología  
+🚀 En busca de mi primera experiencia laboral en el mundo IT  
 
 ---
 
-## 🚀 Sobre mí
-- 📍 Montevideo, Uruguay  
-- 🤝 Me adapto muy bien al trabajo en equipo y con el público  
-- 📚 Siempre aprendiendo nuevas tecnologías y abierto a desafíos  
-- 🔍 Interesado en desarrollo de software, redes y administración de sistemas  
+## 🙋 Sobre mí
+- 📍 Vivo en **Montevideo, Uruguay**  
+- 🤝 Me adapto fácilmente al trabajo en equipo y también disfruto del trato con el público  
+- 📚 Siempre con ganas de aprender nuevas tecnologías y crecer profesionalmente  
+- 🔍 Mis intereses van desde el **desarrollo de software** hasta **redes y administración de sistemas**  
 
 ---
 
 ## 🛠️ Tecnologías y herramientas
 
-### 💻 Lenguajes de programación
+### 💻 Lenguajes
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)  
@@ -24,7 +24,7 @@
 ### 🗄️ Bases de datos
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)  
 
-### 🖥️ Herramientas y software
+### 🖥️ Herramientas
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  
@@ -38,9 +38,10 @@
 ---
 
 ## 📫 Contacto
-- **Email:** garciarochalautaro@gmail.com  
+- **Email:** [garciarochalautaro@gmail.com](mailto:garciarochalautaro@gmail.com)  
 - **Teléfono:** 093 317 705  
+- **LinkedIn:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lautaro-garcia-rocha)  
 
 ---
 
-⭐ *Gracias por visitar mi perfil. Toda oportunidad es un paso hacia adelante.*  
+⭐ *Gracias por pasar por mi perfil. Cada oportunidad es un nuevo paso para seguir creciendo.*  
